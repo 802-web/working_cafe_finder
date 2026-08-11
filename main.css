@@ -106,20 +106,29 @@ body{
 	min-height: 0;
 	border: 1px solid gainsboro;
 
-	display: flex;
-}
-.time_str{
-	flex: 1;
-}
-.time_bar_wrap{
-	flex: 12;
-
 	display: grid;
 	min-height: 0;
 	overflow-y: auto;
 	grid-template-rows :repeat(48, 60px);
+	grid-template-columns: 1fr 12fr;
 	row-rule: 1px dashed gainsboro;
 	rule-break: intersection;
+}
+.time_str{
+	grid-column: 1 / 2;
+	grid-row: 1/-1;
+
+	display: grid;
+	grid-template-rows: subgrid;
+}
+
+.time_bar_wrap{
+	grid-column: 2/ 2;
+
+	min-height: 0;
+	/* overflow-y: auto;
+	grid-template-rows :repeat(48, 60px); */
+
 }
 .time_bar{
 
