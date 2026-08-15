@@ -111,28 +111,24 @@ body{
 	overflow-y: auto;
 	grid-template-rows :repeat(48, 60px);
 	grid-template-columns: 1fr 12fr;
-	row-rule: 1px dashed gainsboro;
+	
 	rule-break: intersection;
 }
 .time_str{
-	grid-column: 1 / 2;
+	grid-column: 1;
 	grid-row: 1/-1;
 
 	display: grid;
 	grid-template-rows: subgrid;
 }
 
-.time_bar_wrap{
-	grid-column: 2/ 2;
-	min-height: 0;
-
-}
 .time_bar{
-	grid-column: 2 / 2;
+	grid-column: 2;
 	grid-row: 1/-1;
 
 	display: grid;
 	grid-template-rows: subgrid;
+	row-rule: 1px dashed gainsboro;
 }
 .time_bar div{
 	height: 60px;
