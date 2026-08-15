@@ -124,16 +124,22 @@ body{
 
 .time_bar_wrap{
 	grid-column: 2/ 2;
-
 	min-height: 0;
-	/* overflow-y: auto;
-	grid-template-rows :repeat(48, 60px); */
 
 }
 .time_bar{
+	grid-column: 2 / 2;
+	grid-row: 1/-1;
 
+	display: grid;
+	grid-template-rows: subgrid;
 }
-
+.time_bar div{
+	height: 60px;
+}
+.sel_slot{
+	background-color: aquamarine;
+}
 
 
 .scale_container{
