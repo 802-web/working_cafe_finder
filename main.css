@@ -154,3 +154,40 @@ body{
 .scale_timeline{
 	width: 100%;
 }
+
+
+.register_page{
+	display: flex;
+	flex-direction: column;
+	/* align-items: stretch; */
+	/* justify-content: stretch; */
+
+	min-height: 60vh;
+	min-width: 60vw;
+}
+.reg_contents{
+	margin: 6% 1% 6% 1%	;
+	font-size: 2rem;
+}
+.task_name{
+	flex: 3 1 0;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+}
+.task_time{
+	flex: 3 1 0;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.task_btns{
+	flex: 1 1 0;
+	align-self: flex-end;
+
+	display: flex;
+	align-items: end;
+}
